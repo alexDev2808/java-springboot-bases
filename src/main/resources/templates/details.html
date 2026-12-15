@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- xmlns:th habilita los atributos th:* de Thymeleaf -->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- th:text reemplaza el texto de ejemplo por el valor del Model -->
+    <title th:text="${title}">Details</title>
+</head>
+<body>
+    <h1>Details Page</h1>
+    <!-- ${name} y ${lastname} vienen de model.addAttribute() en UserController -->
+    <p>Name: <span th:text="${name}">John Doe</span></p>
+    <p>Last Name: <span th:text="${lastname}">Smith</span></p>
+</body>
+</html>
